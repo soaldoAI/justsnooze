@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JustSnooze Store — Official Merch</title>
+<meta name="description" content="Official JustSnooze merch. Nonchalant fits. Limited drops.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0b10">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="apple-touch-icon" href="images/favicon.png">
+<meta property="og:title" content="JustSnooze Store">
+<meta property="og:description" content="Official JustSnooze merch. Limited drops.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0b10; --bg2:#14141c; --line:#26263a; --text:#f4f2ee; --mute:#8b8a99;
+  --accent:#2f7bff; --accent2:#7fc4ff; --danger:#ff6b6b;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{max-width:1320px;margin:0 auto;padding:0 24px}
+.display{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.9}
+
+/* announcement marquee */
+.bar{background:var(--accent);color:#0b0b10;font-weight:800;font-size:12px;letter-spacing:.15em;text-transform:uppercase;overflow:hidden;white-space:nowrap}
+.bar .track{display:inline-block;padding:9px 0;animation:mq 28s linear infinite}
+.bar span{margin:0 28px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* header */
+header{position:sticky;top:0;z-index:40;background:rgba(11,11,16,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:Anton;font-size:28px;letter-spacing:.02em}
+.logo b{color:var(--accent)}
+.links{display:flex;gap:28px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.links a{color:var(--mute);transition:color .2s}
+.links a:hover{color:var(--text)}
+.icons{display:flex;gap:18px;align-items:center}
+.cart-btn{position:relative;display:flex;align-items:center;gap:8px;font-weight:600;font-size:13px;text-transform:uppercase;letter-spacing:.08em}
+.count{background:var(--accent);color:#000;border-radius:99px;font-size:11px;min-width:20px;height:20px;display:grid;place-items:center;padding:0 6px}
+.burger{display:none}
+
+/* hero */
+.hero{position:relative;min-height:88vh;display:grid;align-items:end;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero-bg{position:absolute;inset:0;background:
+  radial-gradient(60% 60% at 75% 30%,rgba(47,123,255,.32),transparent 60%),
+  radial-gradient(40% 40% at 15% 80%,rgba(10,132,224,.14),transparent 60%),var(--bg)}
+.hero-avatar{position:absolute;right:3%;bottom:0;height:88%;max-height:720px;filter:drop-shadow(0 30px 60px rgba(47,123,255,.35));transform-origin:50% 100%;animation:breathe 4.5s ease-in-out infinite}
+@keyframes breathe{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(-1.5deg)}}
+@media(prefers-reduced-motion:reduce){.hero-avatar,.zzz i{animation:none}}
+section,[id]{scroll-margin-top:84px}
+.burger,.cart-btn{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
+footer li a{display:inline-block;padding:9px 0}footer li{margin-bottom:2px}
+.zzz{position:absolute;right:36%;top:14%;font-family:Anton;color:var(--accent);opacity:.9}
+.zzz i{display:block;font-style:normal;animation:float 4s ease-in-out infinite}
+.zzz i:nth-child(1){font-size:90px}
+.zzz i:nth-child(2){font-size:60px;margin-left:90px;animation-delay:.6s;opacity:.7}
+.zzz i:nth-child(3){font-size:38px;margin-left:160px;animation-delay:1.2s;opacity:.45}
+@keyframes float{50%{transform:translateY(-14px)}}
+.hero-inner{position:relative;padding:120px 0 64px;width:100%}
+.hero-copy{max-width:58%}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.25em;text-transform:uppercase;color:var(--accent2);margin-bottom:18px}
+.hero h1{font-size:clamp(64px,9.5vw,160px)}
+.hero h1 .out{-webkit-text-stroke:2px var(--text);color:transparent}
+.hero-row{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-top:28px}
+.hero p{max-width:420px;color:var(--mute);font-size:17px;line-height:1.55}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:18px 30px;border-radius:99px;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;transition:transform .15s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--text);color:#000}
+.btn-ghost{border:1px solid var(--line)}
+.countdown{display:flex;gap:10px}
+.countdown div{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:12px 14px;text-align:center;min-width:72px}
+.countdown b{font-family:Anton;font-size:34px;display:block}
+.countdown small{font-size:10px;letter-spacing:.2em;color:var(--mute);text-transform:uppercase}
+
+/* sections */
+section{padding:96px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:36px;gap:20px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(44px,6vw,84px)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.chip{padding:10px 18px;border:1px solid var(--line);border-radius:99px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.chip.on,.chip:hover{background:var(--text);color:#000;border-color:var(--text)}
+
+/* product grid */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{position:relative;cursor:pointer}
+.thumb{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#22222e,#16161f);border:1px solid var(--line);display:grid;place-items:center}
+.thumb img,.thumb svg{width:78%;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.thumb img.photo{width:100%;height:100%;object-fit:cover}
+.card:hover .thumb svg,.card:hover .thumb img{transform:scale(1.06) rotate(-2deg)}
+.tag{position:absolute;top:14px;left:14px;font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;padding:6px 10px;border-radius:99px;background:var(--accent);color:#000}
+.tag.sold{background:var(--danger);color:#fff}
+.quick{position:absolute;left:14px;right:14px;bottom:14px;padding:14px;border-radius:14px;background:var(--text);color:#000;font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:0;transform:translateY(10px);transition:.25s}
+.card:hover .quick{opacity:1;transform:none}
+.meta{display:flex;justify-content:space-between;padding:14px 4px 0;font-weight:600;font-size:15px}
+.meta .price{color:var(--mute)}
+
+/* collections */
+.cols{display:grid;grid-template-columns:1.3fr 1fr;gap:20px}
+.col{position:relative;border-radius:24px;overflow:hidden;min-height:460px;padding:36px;display:flex;flex-direction:column;justify-content:end;border:1px solid var(--line)}
+.col h3{font-size:clamp(40px,5vw,72px)}
+.col p{color:var(--mute);margin:10px 0 20px}
+.col.a{background:linear-gradient(160deg,#0d2a7a,#0b0b10 70%)}
+.col.b{background:linear-gradient(160deg,#08457a,#0b0b10 70%)}
+.col .big{position:absolute;top:20px;right:28px;font-family:Anton;font-size:180px;opacity:.12;line-height:1}
+
+/* video strip */
+.yt{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.yt-frame{aspect-ratio:16/9;border-radius:24px;overflow:hidden;border:1px solid var(--line);background:#000}
+.yt-frame iframe{width:100%;height:100%;border:0}
+.yt h2{font-size:clamp(44px,5vw,80px);margin-bottom:18px}
+.yt p{color:var(--mute);line-height:1.6;margin-bottom:28px;max-width:460px}
+
+/* newsletter */
+.news{border-top:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+.news h2{font-size:clamp(48px,8vw,120px)}
+.news form{display:flex;gap:10px;max-width:520px;margin:30px auto 0}
+.news input{flex:1;background:var(--bg2);border:1px solid var(--line);border-radius:99px;padding:18px 24px;color:var(--text);font:inherit;outline:none}
+.news input:focus{border-color:var(--accent)}
+
+/* footer */
+footer{padding:64px 0 36px;color:var(--mute);font-size:14px}
+.fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;margin-bottom:48px}
+footer h4{color:var(--text);font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:16px}
+footer li{list-style:none;margin-bottom:10px}
+footer a:hover{color:var(--text)}
+.socials{display:flex;gap:12px;margin-top:18px}
+.socials a{width:42px;height:42px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center}
+.socials a:hover{background:var(--text);color:#000}
+.legal{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:24px;font-size:12px;flex-wrap:wrap;gap:10px}
+
+/* drawers & modal */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:.3s;z-index:50}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;height:100%;width:min(440px,100%);background:var(--bg2);border-left:1px solid var(--line);z-index:60;transform:translateX(100%);transition:transform .35s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.d-head{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
+.d-head h3{font-family:Anton;font-size:28px;text-transform:uppercase}
+.d-body{flex:1;overflow:auto;padding:16px 24px}
+.d-foot{padding:24px;border-top:1px solid var(--line)}
+.line{display:grid;grid-template-columns:76px 1fr auto;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}
+.line .mini{aspect-ratio:1;border-radius:12px;background:var(--bg);display:grid;place-items:center}
+.line .mini svg,.line .mini img{width:80%}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:99px;margin-top:8px}
+.qty button{width:30px;height:30px}
+.sub{display:flex;justify-content:space-between;font-weight:800;font-size:18px;margin-bottom:16px}
+.empty{text-align:center;color:var(--mute);padding:60px 0}
+.modal{position:fixed;inset:0;display:grid;place-items:center;z-index:70;pointer-events:none;opacity:0;transition:.25s;padding:20px}
+.modal.on{opacity:1;pointer-events:auto}
+.m-card{background:var(--bg2);border:1px solid var(--line);border-radius:28px;max-width:980px;width:100%;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;max-height:92vh}
+.m-img{background:var(--bg);display:grid;place-items:center;padding:30px}
+.m-img svg,.m-img img{width:85%}
+.m-info{padding:40px;overflow:auto;position:relative}
+.m-info h3{font-family:Anton;font-size:48px;text-transform:uppercase;line-height:.95}
+.m-info .price{font-size:22px;margin:14px 0 22px;color:var(--accent)}
+.m-info p{color:var(--mute);line-height:1.6;margin-bottom:24px}
+.sizes{display:flex;gap:8px;margin:10px 0 26px;flex-wrap:wrap}
+.sizes button{min-width:54px;padding:0 12px;height:46px;border:1px solid var(--line);border-radius:12px;font-weight:600}
+.sizes button.on{background:var(--text);color:#000}
+.close{position:absolute;top:18px;right:18px;width:40px;height:40px;border-radius:50%;border:1px solid var(--line)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,120px);visibility:hidden;background:var(--text);color:#000;padding:14px 22px;border-radius:99px;font-weight:700;z-index:80;transition:.3s}
+.toast.on{transform:translate(-50%,0);visibility:visible}
+
+@media(max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}.cols,.yt{grid-template-columns:1fr}.fgrid{grid-template-columns:1fr 1fr}.m-card{grid-template-columns:1fr}.m-img{max-height:40vh}}
+@media(max-width:720px){.links{display:none}.links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:12px 24px;border-bottom:1px solid var(--line)}.links.open a{padding:14px 0;font-size:15px}.filters{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:4px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.chip{white-space:nowrap;flex:none;padding:12px 18px}.burger{display:inline-flex}.zzz{display:none}.hero-copy{max-width:100%}.hero-avatar{height:38%;right:-10%;top:90px;bottom:auto;opacity:.25}section{padding:64px 0}.grid{gap:12px}.news form{flex-direction:column}}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="track" id="marquee"></div></div>
+
+<header>
+  <div class="wrap nav">
+    <button class="burger" aria-label="Menu" aria-controls="nav" onclick="document.querySelector('.links').classList.toggle('open')">
+      <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 17h18"/></svg>
+    </button>
+    <a href="#" class="logo"><img src="images/wordmark-white.png" alt="JustSnooze" height="34"></a>
+    <nav class="links" id="nav">
+      <a href="#shop">Shop All</a>
+      <a href="#collections">Collections</a>
+      <a href="#watch">Watch</a>
+      <a href="#notify">Drops</a>
+    </nav>
+    <div class="icons">
+      <button class="cart-btn" onclick="openCart()">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 7h14l-1.5 12h-11zM9 7a3 3 0 016 0"/></svg>
+        Cart <span class="count" id="count">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="hero-bg"></div>
+  <img class="hero-avatar" src="images/avatar.png" alt="JustSnooze"><div class="zzz" aria-hidden="true"><i>Z</i><i>Z</i><i>Z</i></div>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+    <div class="eyebrow">● Drop 01 — Now Live</div>
+    <h1 class="display">Stay<br><span class="out">Nonchalant</span></h1>
+    <p style="margin-top:26px">Official JustSnooze merch. Heavyweight fits for people who don't panic. Limited runs — once it's gone, it's gone.</p>
+    <div style="display:flex;gap:12px;margin-top:26px;flex-wrap:wrap">
+      <a href="#shop" class="btn btn-primary">Shop the drop →</a>
+      <a href="#watch" class="btn btn-ghost">Watch Snooze</a>
+    </div>
+    <div class="eyebrow" style="margin:36px 0 10px;color:var(--mute)">Drop closes in</div>
+    <div class="countdown" id="countdown"></div>
+    </div>
+  </div>
+</section>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 class="display">The Drop</h2>
+      <div class="filters" id="filters"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="collections" style="padding-top:0">
+  <div class="wrap cols">
+    <a href="#shop" class="col a" onclick="setFilter('Collection 01')">
+      <span class="big">01</span>
+      <div class="eyebrow">Collection</div>
+      <h3 class="display">Collection 01</h3>
+      <p>The first run. Core tees, hoodies and caps.</p>
+      <span class="btn btn-primary" style="align-self:start">Shop now</span>
+    </a>
+    <a href="#shop" class="col b" onclick="setFilter('Praise')">
+      <span class="big">✝</span>
+      <div class="eyebrow">Capsule</div>
+      <h3 class="display">Praise God</h3>
+      <p>Faith-first pieces. Wear it loud, live it quiet.</p>
+      <span class="btn btn-primary" style="align-self:start">Shop now</span>
+    </a>
+  </div>
+</section>
+
+<section id="watch" style="padding-top:0">
+  <div class="wrap yt">
+    <div class="yt-frame" id="ytFrame"></div>
+    <div>
+      <div class="eyebrow">On YouTube</div>
+      <h2 class="display">Latest from<br>Snooze</h2>
+      <p>His newest video, always — this updates by itself every time Snooze posts. Every merch drop gets announced on the channel first, so subscribe so you don't miss one.</p>
+      <a class="btn btn-primary" id="ytLink" target="_blank" rel="noopener">Subscribe on YouTube</a>
+    </div>
+  </div>
+</section>
+
+<section class="news" id="notify">
+  <div class="wrap">
+    <div class="eyebrow">Don't sleep on it</div>
+    <h2 class="display">Get Notified</h2>
+    <p style="color:var(--mute);margin-top:14px">First access to every drop. No spam, just snooze.</p>
+    <form id="newsForm">
+      <input type="email" required placeholder="your@email.com" aria-label="Email">
+      <button class="btn btn-primary" type="submit">Notify me</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <img src="images/wordmark-white.png" alt="JustSnooze" height="44">
+        <p style="margin-top:12px;max-width:300px">Official merch store of JustSnooze. Nonchalant streamer. Praise God.</p>
+        <div class="socials" id="socials"></div>
+      </div>
+      <div><h4>Shop</h4><ul><li><a href="#shop">All Products</a></li><li><a href="#collections">Collections</a></li><li><a href="#shop" onclick="setFilter('Tees')">Tees</a></li><li><a href="#shop" onclick="setFilter('Hoodies')">Hoodies</a></li></ul></div>
+      <div><h4>Help</h4><ul><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li><li><a href="#">Size Guide</a></li><li><a href="mailto:hello@justsnooze.store">Contact</a></li></ul></div>
+      <div><h4>Legal</h4><ul><li><a href="#">Privacy</a></li><li><a href="#">Terms</a></li></ul></div>
+    </div>
+    <div class="legal"><span>© <span id="yr"></span> JustSnooze. All rights reserved.</span><span>justsnooze.store</span></div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim" onclick="closeAll()"></div>
+
+<aside class="drawer" id="cart" aria-label="Cart">
+  <div class="d-head"><h3>Your Cart</h3><button class="close" style="position:static" onclick="closeAll()">✕</button></div>
+  <div class="d-body" id="cartBody"></div>
+  <div class="d-foot">
+    <div class="sub"><span>Subtotal</span><span id="subtotal">$0</span></div>
+    <button class="btn btn-primary" style="width:100%;justify-content:center" onclick="checkout()">Check out</button>
+    <p style="color:var(--mute);font-size:12px;text-align:center;margin-top:12px">Shipping & taxes calculated at checkout</p>
+  </div>
+</aside>
+
+<div class="modal" id="modal"><div class="m-card" id="mCard"></div></div>
+<div class="toast" id="toast"></div>
+
+<script src="config.js"></script>
+<script>
+const C = window.STORE;
+const $ = s => document.querySelector(s);
+const esc = v => String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money = n => C.currencySymbol + n.toFixed(2).replace(/\.00$/,'');
+let cart = []; try{ cart = JSON.parse(localStorage.getItem('jsCart')||'[]') }catch(e){}
+let filter = 'All';
+
+/* garment mock-ups with the JustSnooze wordmark printed on them (replace with real photos via `image`) */
+function art(p){
+  if(p.image) return `<img class="${p.photo?'photo':''}" src="${p.image}" alt="${esc(p.name)}" loading="lazy">`;
+  const f=p.color, wm=`images/wordmark-${p.logo||'white'}.png`;
+  const shapes={
+    tee:`<path d="M60 40l40-20h40c0 14 14 24 20 24s20-10 20-24h40l40 20 20 50-40 16v134H80V106L40 90z" fill="${f}" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>`,
+    hoodie:`<path d="M60 52l46-26c8 22 26 34 54 34s46-12 54-34l46 26 22 70-38 14v110H76V136l-38-14z" fill="${f}" stroke="#fff" stroke-opacity=".14" stroke-width="2"/><path d="M106 26c4 30 26 44 54 44s50-14 54-44" fill="none" stroke="#000" stroke-opacity=".2" stroke-width="5"/><rect x="118" y="196" width="84" height="36" rx="8" fill="#000" fill-opacity=".1"/>`,
+    pants:`<path d="M100 30h120l14 230h-54l-20-160-20 160H86z" fill="${f}" stroke="#fff" stroke-opacity=".14" stroke-width="2"/>`
+  };
+  const pos={tee:[100,96,120],hoodie:[100,110,120],pants:[184,150,40]}[p.type]||[100,96,120];
+  const [x,y,w]=pos;
+  return `<svg viewBox="0 0 320 280" xmlns="http://www.w3.org/2000/svg">${shapes[p.type]||shapes.tee}<image href="${wm}" x="${x}" y="${y}" width="${w}" height="${w*130/389}"/></svg>`;
+}
+
+const priceOf=(p,size)=>((p.variantMap&&p.variantMap[size||'default'])||{}).price ?? p.price;
+
+function renderFilters(){
+  const cats=['All',...new Set(C.products.flatMap(p=>p.tags))];
+  $('#filters').innerHTML=cats.map(c=>`<button class="chip ${c===filter?'on':''}" onclick="setFilter('${c}')">${esc(c)}</button>`).join('');
+}
+function setFilter(c){filter=c;renderFilters();renderGrid()}
+function renderGrid(){
+  const list=C.products.filter(p=>filter==='All'||p.tags.includes(filter));
+  $('#grid').innerHTML=list.map(p=>`
+    <div class="card" onclick="openProduct('${p.id}')">
+      <div class="thumb">${p.soldOut?'<span class="tag sold">Sold out</span>':p.badge?`<span class="tag">${esc(p.badge)}</span>`:''}${art(p)}
+        ${p.soldOut?'':`<button class="quick" onclick="event.stopPropagation();openProduct('${p.id}')">Quick add +</button>`}
+      </div>
+      <div class="meta"><span>${esc(p.name)}</span><span class="price">${money(p.price)}</span></div>
+    </div>`).join('');
+}
+
+let selSize=null;
+function openProduct(id){
+  const p=C.products.find(x=>x.id===id); selSize=null;
+  $('#mCard').innerHTML=`
+    <div class="m-img">${art(p)}</div>
+    <div class="m-info">
+      <button class="close" onclick="closeAll()">✕</button>
+      <div class="eyebrow">${esc(p.tags[0])}</div>
+      <h3>${esc(p.name)}</h3>
+      <div class="price">${money(p.price)}</div>
+      <p>${esc(p.desc)}</p>
+      ${p.sizes?`<div class="eyebrow" style="color:var(--mute);margin:0">Size</div><div class="sizes">${p.sizes.map(s=>{const v=(p.variantMap||{})[s];const out=v&&v.soldOut;return `<button ${out?'disabled style="opacity:.3;text-decoration:line-through"':''} onclick="pickSize(this,'${esc(s).replace(/'/g,'&#39;')}')">${esc(s)}</button>`}).join('')}</div>`:''}
+      <button class="btn btn-primary" style="width:100%;justify-content:center" ${p.soldOut?'disabled style="opacity:.4;width:100%"':''} onclick="addToCart('${p.id}')">${p.soldOut?'Sold out':'Add to cart'}</button>
+    </div>`;
+  $('#modal').classList.add('on');$('#scrim').classList.add('on');
+}
+function pickSize(el,s){document.querySelectorAll('.sizes button').forEach(b=>b.classList.remove('on'));el.classList.add('on');selSize=s}
+function addToCart(id){
+  const p=C.products.find(x=>x.id===id);
+  if(p.sizes&&!selSize){toast('Pick a size first');return}
+  const key=id+'|'+(selSize||'');
+  const ex=cart.find(i=>i.key===key);
+  ex?ex.qty++:cart.push({key,id,size:selSize,qty:1});
+  save();$('#modal').classList.remove('on');openCart();
+}
+function changeQty(key,d){const i=cart.find(x=>x.key===key);i.qty+=d;if(i.qty<1)cart=cart.filter(x=>x!==i);save();renderCart()}
+function save(){try{localStorage.setItem('jsCart',JSON.stringify(cart))}catch(e){}renderCount()}
+function renderCount(){$('#count').textContent=cart.reduce((a,b)=>a+b.qty,0)}
+function renderCart(){
+  if(!cart.length){$('#cartBody').innerHTML='<div class="empty"><div class="display" style="font-size:60px">ZZZ</div><p style="margin-top:10px">Your cart is sleeping.</p></div>';$('#subtotal').textContent=money(0);return}
+  let sub=0;
+  $('#cartBody').innerHTML=cart.map(i=>{const p=C.products.find(x=>x.id===i.id);if(!p)return'';const up=priceOf(p,i.size);sub+=up*i.qty;return`
+    <div class="line"><div class="mini">${art(p)}</div>
+      <div><div style="font-weight:600">${esc(p.name)}</div><div style="color:var(--mute);font-size:13px">${i.size?'Size '+i.size:''}</div>
+        <div class="qty"><button onclick="changeQty('${i.key}',-1)">−</button><span style="padding:0 8px">${i.qty}</span><button onclick="changeQty('${i.key}',1)">+</button></div></div>
+      <div style="font-weight:600">${money(up*i.qty)}</div></div>`}).join('');
+  $('#subtotal').textContent=money(sub);
+}
+function openCart(){renderCart();$('#cart').classList.add('on');$('#scrim').classList.add('on')}
+function closeAll(){['#cart','#modal','#scrim'].forEach(s=>$(s).classList.remove('on'))}
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');setTimeout(()=>t.classList.remove('on'),2200)}
+
+/* Checkout: Fourthwall cart when connected, otherwise the first item's paymentLink */
+async function checkout(){
+  if(!cart.length)return toast('Cart is empty');
+  if(FW.on){
+    const items=cart.map(i=>{const p=C.products.find(x=>x.id===i.id);const v=p&&p.variantMap&&p.variantMap[i.size||'default'];return v?{variantId:v.id,quantity:i.qty}:null}).filter(Boolean);
+    if(!items.length)return toast('Those items are no longer available');
+    try{
+      toast('Taking you to secure checkout…');
+      const c=await fwApi('/carts',{method:'POST',body:JSON.stringify({items})});
+      const d=FW.shopDomain; if(!d||!c.id) throw 0;
+      return location.href=`https://${d}/cart/checkout?cartId=${encodeURIComponent(c.id)}&currency=${FW.currency}`;
+    }catch(e){return toast('Checkout is unavailable right now — please try again')}
+  }
+  const first=C.products.find(x=>x.id===cart[0].id);
+  if(first.paymentLink) return location.href=first.paymentLink;
+  toast('Checkout not connected yet — add links in config.js');
+}
+
+/* ---------- Fourthwall Storefront API ---------- */
+const FW={on:false,currency:(C.fourthwall||{}).currency||'AUD',shopDomain:''};
+async function fwApi(path,opt={}){
+  const f=C.fourthwall, sep=path.includes('?')?'&':'?';
+  const r=await fetch(`https://storefront-api.fourthwall.com/v1${path}${sep}storefront_token=${encodeURIComponent(f.storefrontToken)}&currency=${FW.currency}`,opt.body?{...opt,headers:{'Content-Type':'application/json'}}:opt);
+  if(!r.ok) throw new Error('fw '+r.status); return r.json();
+}
+const plain=html=>{const d=new DOMParser().parseFromString(String(html||''),'text/html');return (d.body.textContent||'').replace(/\s+/g,' ').trim()};
+function mapOffer(o,tags){
+  const vs=(o.variants||[]); const colors=new Set(vs.map(v=>v.attributes?.color?.name).filter(Boolean));
+  const label=v=>colors.size>1?(v.name||[v.attributes?.color?.name,v.attributes?.size?.name].filter(Boolean).join(' / ')):(v.attributes?.size?.name||v.name||'default');
+  const variantMap={}; vs.forEach(v=>variantMap[vs.length>1?label(v):'default']={id:v.id,price:Number(v.unitPrice?.value||0),soldOut:String(v.stock?.type).toUpperCase()==='LIMITED'&&v.stock.inStock<=0});
+  const img=(o.images&&o.images[0])||(vs[0]&&vs[0].images&&vs[0].images[0]);
+  return {id:o.id,name:o.name,desc:plain(o.description),price:Number(vs[0]?.unitPrice?.value||0),
+    image:img?(img.transformedUrl||img.url):'',photo:true,tags:tags.length?tags:['Shop'],
+    sizes:vs.length>1?Object.keys(variantMap):undefined,variantMap,soldOut:/sold.?out/i.test(o.state?.type||'')};
+}
+async function loadFourthwall(){
+  const f=C.fourthwall; if(!f||!f.storefrontToken) return;
+  try{
+    const shop=await fwApi('/shop'); FW.shopDomain=shop.publicDomain||shop.domain;
+    const cols=(await fwApi('/collections?size=20')).results||[];
+    const byId={};
+    for(const col of cols.slice(0,12)){
+      const prods=(await fwApi(`/collections/${encodeURIComponent(col.slug)}/products?size=100`)).results||[];
+      prods.filter(o=>o.type!=='BUNDLE').forEach(o=>{const t=col.slug==='all'?[]:[col.name];byId[o.id]?byId[o.id].tags.push(...t):(byId[o.id]=mapOffer(o,t))});
+    }
+    const list=Object.values(byId).map(p=>(p.tags=[...new Set(p.tags.filter(t=>t!=='Shop'))],p.tags.length||p.tags.push('Shop'),p));
+    if(list.length){C.products=list;FW.on=true;C.currencySymbol='A$';cart=cart.filter(i=>C.products.some(p=>p.id===i.id));save();filter='All';renderFilters();renderGrid();renderCount()}
+  }catch(e){console.warn('Fourthwall load failed, showing sample products',e)}
+}
+
+/* countdown */
+function tick(){
+  const d=Math.max(0,new Date(C.dropEnds)-new Date());
+  const v=[Math.floor(d/864e5),Math.floor(d/36e5)%24,Math.floor(d/6e4)%60,Math.floor(d/1e3)%60];
+  $('#countdown').innerHTML=['Days','Hrs','Min','Sec'].map((l,i)=>`<div><b>${String(v[i]).padStart(2,'0')}</b><small>${l}</small></div>`).join('');
+}
+
+/* newsletter */
+$('#newsForm').addEventListener('submit',async e=>{
+  e.preventDefault();const email=e.target.querySelector('input').value;
+  if(!C.newsletterEndpoint){toast('Sign-ups open soon — subscribe on YouTube for now');return}
+  try{ const r=await fetch(C.newsletterEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email})}); if(!r.ok) throw 0; e.target.reset();toast("You're on the list 💤") }catch(err){toast('Something went wrong — try again')}
+});
+
+/* init */
+$('#marquee').innerHTML=Array(2).fill(C.announcements.map(a=>`<span>${a}</span><span>✦</span>`).join('')).join('');
+{const y=C.youtube||{}, id=String(y.featuredVideoId||'').replace(/[^\w-]/g,''), ch=String(y.channelId||'').replace(/[^\w-]/g,'');
+ const src=id?`https://www.youtube-nocookie.com/embed/${id}`:ch.startsWith('UC')?`https://www.youtube-nocookie.com/embed/videoseries?list=UU${ch.slice(2)}`:'';
+ $('#ytFrame').innerHTML=src?`<iframe src="${src}" title="Latest JustSnooze videos" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>`:`<a href="${esc(y.url)}" target="_blank" rel="noopener" style="display:grid;place-items:center;height:100%;background:radial-gradient(circle,#0d2a7a,#000)"><span class="display" style="font-size:64px">▶ Watch</span></a>`;}
+$('#ytLink').href=C.youtube.url+'?sub_confirmation=1';
+const icon={youtube:'▶',tiktok:'♪',instagram:'◎',x:'𝕏',twitch:'◆',kick:'K'};
+$('#socials').innerHTML=Object.entries(C.socials).filter(([,u])=>u).map(([k,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${k}">${icon[k]||'•'}</a>`).join('');
+$('#yr').textContent=new Date().getFullYear();
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.links').classList.remove('open')));
+document.addEventListener('keydown',e=>e.key==='Escape'&&closeAll());
+renderFilters();renderGrid();renderCount();tick();loadFourthwall();setInterval(tick,1000);
+</script>
+</body>
+</html>
